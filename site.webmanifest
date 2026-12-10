@@ -1,0 +1,11 @@
+{
+  "name": "HikmaSphere",
+  "short_name": "HikmaSphere",
+  "icons": [
+    { "src": "/assets/logo-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/assets/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ],
+  "theme_color": "#0B3D33",
+  "background_color": "#FAF8F2",
+  "display": "browser"
+}
