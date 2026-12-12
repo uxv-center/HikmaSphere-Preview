@@ -2,7 +2,8 @@
 // On the English start page "/" only: a stored choice wins; without one, the first supported browser language is used.
 // Every other URL keeps its language, so shared links always open as sent. Without JavaScript the site works unchanged.
 (function () {
-  var SUPPORTED = ["en", "de", "fr", "ar", "tr", "bs"], KEY = "hs-lang";
+  // Supported languages come from <html data-langs="..."> (generated from content/languages.json), so no list here.
+  var SUPPORTED = (document.documentElement.getAttribute("data-langs") || "en").split(" "), KEY = "hs-lang";
   function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   function set(v) { try { localStorage.setItem(KEY, v); } catch (e) { /* storage blocked: choice is not remembered */ } }
   document.addEventListener("click", function (e) {

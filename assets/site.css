@@ -166,7 +166,8 @@ th { background: var(--green-900); color: #fff; font-weight: 600; }
 .langs summary:hover { border-color: var(--gold-light); color: var(--gold-light); }
 .globe { width: 15px; height: 15px; border: 1.6px solid currentColor; border-radius: 50%; position: relative; display: inline-block; }
 .globe::before { content: ""; position: absolute; inset: 0 3.5px; border: 1.4px solid currentColor; border-radius: 50%; }
-.langs ul { position: absolute; inset-inline-end: 0; top: calc(100% + .5rem); background: #fff; list-style: none; margin: 0; padding: .4rem; border-radius: 12px; box-shadow: 0 12px 32px rgba(0,0,0,.25); min-width: 10rem; z-index: 20; }
+.langs ul { position: absolute; inset-inline-end: 0; top: calc(100% + .5rem); background: #fff; list-style: none; margin: 0; padding: .4rem; border-radius: 12px; box-shadow: 0 12px 32px rgba(0,0,0,.25); z-index: 20;
+  display: grid; grid-template-columns: repeat(2, minmax(7.5rem, 1fr)); gap: .1rem; width: max-content; max-width: calc(100vw - 1.5rem); max-height: calc(100vh - 6rem); overflow-y: auto; }  /* 10 languages: two compact columns */
 .langs a { display: block; padding: .5rem .8rem; border-radius: 8px; color: var(--ink); text-decoration: none; }
 .langs a:hover, .langs a:focus-visible { background: var(--green-100); }
 .langs ul a:focus-visible { outline-color: var(--green-700); }  /* white dropdown inside the dark header */
@@ -218,5 +219,5 @@ th { background: var(--green-900); color: #fff; font-weight: 600; }
 
 /* Preview version (workers.dev) */
 .preview-banner { margin: 0; padding: .55rem 1rem; background: #FFF2CC; color: #5C4200; border-bottom: 1px solid #E8D29A; text-align: center; font-size: .92rem; }
-.mail-off { color: var(--muted, #555); white-space: nowrap; }
+.mail-off { color: var(--muted, #555); overflow-wrap: anywhere; }  /* may wrap: long address + note must fit 320 px */
 .mail-off small { font-size: .8em; }
